@@ -32,8 +32,8 @@
     "modmenu": "*"
   },
   "contact": {
-    "homepage": "https://github.com/firesmasher-c6/KestrelMod",
-    "sources": "https://github.com/firesmasher-c6/KestrelMod",
-    "issues": "https://github.com/firesmasher-c6/KestrelMod/issues"
+    "homepage": "https://github.com/firesmasher-c6/KestrelMinecraftMod",
+    "sources": "https://github.com/firesmasher-c6/KestrelMinecraftMod",
+    "issues": "https://github.com/firesmasher-c6/KestrelMinecraftMod/issues"
   }
 }

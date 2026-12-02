@@ -9,13 +9,13 @@
 [![Environment](https://img.shields.io/badge/Environment-Client--side-blue?style=for-the-badge)](#-what-is-kestrel)
 [![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net/)
 
-[![Build](https://img.shields.io/github/actions/workflow/status/firesmasher-c6/KestrelMod/build.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=build)](https://github.com/firesmasher-c6/KestrelMod/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/firesmasher-c6/KestrelMod?style=flat-square&logo=github)](https://github.com/firesmasher-c6/KestrelMod/releases)
-[![Downloads](https://img.shields.io/github/downloads/firesmasher-c6/KestrelMod/total?style=flat-square&logo=github)](https://github.com/firesmasher-c6/KestrelMod/releases)
-[![Issues](https://img.shields.io/github/issues/firesmasher-c6/KestrelMod?style=flat-square)](https://github.com/firesmasher-c6/KestrelMod/issues)
-[![Stars](https://img.shields.io/github/stars/firesmasher-c6/KestrelMod?style=flat-square)](https://github.com/firesmasher-c6/KestrelMod/stargazers)
-[![License](https://img.shields.io/github/license/firesmasher-c6/KestrelMod?style=flat-square)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/firesmasher-c6/KestrelMod?style=flat-square)](https://github.com/firesmasher-c6/KestrelMod/commits)
+[![Build](https://img.shields.io/github/actions/workflow/status/firesmasher-c6/KestrelMinecraftMod/build.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=build)](https://github.com/firesmasher-c6/KestrelMinecraftMod/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/firesmasher-c6/KestrelMinecraftMod?style=flat-square&logo=github)](https://github.com/firesmasher-c6/KestrelMinecraftMod/releases)
+[![Downloads](https://img.shields.io/github/downloads/firesmasher-c6/KestrelMinecraftMod/total?style=flat-square&logo=github)](https://github.com/firesmasher-c6/KestrelMinecraftMod/releases)
+[![Issues](https://img.shields.io/github/issues/firesmasher-c6/KestrelMinecraftMod?style=flat-square)](https://github.com/firesmasher-c6/KestrelMinecraftMod/issues)
+[![Stars](https://img.shields.io/github/stars/firesmasher-c6/KestrelMinecraftMod?style=flat-square)](https://github.com/firesmasher-c6/KestrelMinecraftMod/stargazers)
+[![License](https://img.shields.io/github/license/firesmasher-c6/KestrelMinecraftMod?style=flat-square)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/firesmasher-c6/KestrelMinecraftMod?style=flat-square)](https://github.com/firesmasher-c6/KestrelMinecraftMod/commits)
 
 [Features](#-features) · [Installation](#-installation) · [Quick start](#-quick-start) · [Configuration](#-configuration) · [FAQ](#-faq) · [Developers](#-developer-guide) · [Changelog](CHANGELOG.md)
 
@@ -133,7 +133,7 @@ Minecraft spends a large part of every frame drawing entities: other players, mo
    - Fabric API
    - Cloth Config API
    - Mod Menu *(recommended, gives you the config button)*
-3. **Download Kestrel** from the [Releases page](https://github.com/firesmasher-c6/KestrelMod/releases) and drop the `kestrel-<version>.jar` into the same `mods` folder. Do **not** use the `-sources` jar.
+3. **Download Kestrel** from the [Releases page](https://github.com/firesmasher-c6/KestrelMinecraftMod/releases) and drop the `kestrel-<version>.jar` into the same `mods` folder. Do **not** use the `-sources` jar.
 4. **Launch the game** with the Fabric 1.21.11 profile.
 
 Your `mods` folder should look something like this:
@@ -447,7 +447,7 @@ Not at this time. Kestrel is built specifically for **1.21.11**.
 | Nothing seems different | Make sure **Enable Kestrel** is on, the category's **Limit this category** is on, and your limits are low enough to matter. |
 | Config seems broken | Close the game and delete `config/kestrel.json` to reset it. |
 
-Still stuck? [Open an issue](https://github.com/firesmasher-c6/KestrelMod/issues) with your `latest.log` and a list of your mods.
+Still stuck? [Open an issue](https://github.com/firesmasher-c6/KestrelMinecraftMod/issues) with your `latest.log` and a list of your mods.
 
 ---
 
@@ -481,8 +481,8 @@ Versions are controlled in [`gradle.properties`](gradle.properties).
 ### Getting the source
 
 ```bash
-git clone https://github.com/firesmasher-c6/KestrelMod.git
-cd KestrelMod
+git clone https://github.com/firesmasher-c6/KestrelMinecraftMod.git
+cd KestrelMinecraftMod
 ```
 
 ### Optional: generate the Gradle wrapper
@@ -542,7 +542,7 @@ This starts Minecraft 1.21.11 with Kestrel, Fabric API, Cloth Config and Mod Men
 ### Project structure
 
 ```
-KestrelMod/
+KestrelMinecraftMod/
 ├── .github/workflows/
 │   ├── build.yml                  # CI: build on push / PR
 │   └── release.yml                # Build and publish a release on v* tags
@@ -649,7 +649,7 @@ Contributions are welcome.
 4. Update `README.md` and `CHANGELOG.md` where relevant.
 5. Open a pull request describing what changed and why.
 
-Bug reports and feature requests go to the [issue tracker](https://github.com/firesmasher-c6/KestrelMod/issues). Please include your Minecraft, Fabric Loader and Kestrel versions, and attach `latest.log` for crashes.
+Bug reports and feature requests go to the [issue tracker](https://github.com/firesmasher-c6/KestrelMinecraftMod/issues). Please include your Minecraft, Fabric Loader and Kestrel versions, and attach `latest.log` for crashes.
 
 ---
 

@@ -41,5 +41,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optional mixins (particles, frame counter) use `require = 0`, so a mapping mismatch disables only that feature.
 - GitHub Actions workflows for build verification and tagged releases.
 
-[Unreleased]: https://github.com/firesmasher-c6/KestrelMod/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/firesmasher-c6/KestrelMod/releases/tag/v1.0.0
+[Unreleased]: https://github.com/firesmasher-c6/KestrelMinecraftMod/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/firesmasher-c6/KestrelMinecraftMod/releases/tag/v1.0.0

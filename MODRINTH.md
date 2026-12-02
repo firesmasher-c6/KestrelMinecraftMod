@@ -57,5 +57,5 @@ Performance gains depend on your hardware, settings, and the number of entities 
 
 ## Links
 
-- [Source code and issue tracker](https://github.com/firesmasher-c6/KestrelMod)
+- [Source code and issue tracker](https://github.com/firesmasher-c6/KestrelMinecraftMod)
 - [Changelog](CHANGELOG.md)
