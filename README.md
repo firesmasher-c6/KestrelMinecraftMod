@@ -50,6 +50,7 @@
 - [Troubleshooting](#-troubleshooting)
 - [Developer guide](#-developer-guide)
 - [Contributing](#-contributing)
+- [Acknowledgements](#-acknowledgements)
 - [License](#-license)
 
 ---
@@ -649,6 +650,12 @@ Contributions are welcome.
 5. Open a pull request describing what changed and why.
 
 Bug reports and feature requests go to the [issue tracker](https://github.com/firesmasher-c6/KestrelMod/issues). Please include your Minecraft, Fabric Loader and Kestrel versions, and attach `latest.log` for crashes.
+
+---
+
+## 🙏 Acknowledgements
+
+Development assistance: **GitHub Copilot** and **Claude**.
 
 ---
 
