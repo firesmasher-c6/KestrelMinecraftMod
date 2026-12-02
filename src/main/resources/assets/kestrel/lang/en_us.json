@@ -1,0 +1,6 @@
+{
+  "key.kestrel.toggle": "Toggle Kestrel",
+  "key.kestrel.config": "Open Kestrel Config",
+  "kestrel.msg.on": "Kestrel: ON",
+  "kestrel.msg.off": "Kestrel: OFF"
+}

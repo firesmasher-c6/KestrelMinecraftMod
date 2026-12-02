@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "kestrel",
+  "version": "${version}",
+  "name": "Kestrel",
+  "description": "Client-side FPS optimizer: limit rendered players, entities and dropped items.",
+  "icon": "assets/kestrel/icon.png",
+  "authors": [
+    "firesmasher-c6"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.kestrel.KestrelMod"
+    ],
+    "modmenu": [
+      "com.kestrel.gui.KestrelModMenu"
+    ]
+  },
+  "mixins": [
+    "kestrel.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "contact": {
+    "homepage": "https://github.com/firesmasher-c6/KestrelMod",
+    "sources": "https://github.com/firesmasher-c6/KestrelMod",
+    "issues": "https://github.com/firesmasher-c6/KestrelMod/issues"
+  }
+}
