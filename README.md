@@ -9,13 +9,7 @@
 [![Environment](https://img.shields.io/badge/Environment-Client--side-blue?style=for-the-badge)](#-what-is-kestrel)
 [![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net/)
 
-[![Build](https://img.shields.io/github/actions/workflow/status/firesmasher-c6/KestrelMinecraftMod/build.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=build)](https://github.com/firesmasher-c6/KestrelMinecraftMod/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/firesmasher-c6/KestrelMinecraftMod?style=flat-square&logo=github)](https://github.com/firesmasher-c6/KestrelMinecraftMod/releases)
-[![Downloads](https://img.shields.io/github/downloads/firesmasher-c6/KestrelMinecraftMod/total?style=flat-square&logo=github)](https://github.com/firesmasher-c6/KestrelMinecraftMod/releases)
-[![Issues](https://img.shields.io/github/issues/firesmasher-c6/KestrelMinecraftMod?style=flat-square)](https://github.com/firesmasher-c6/KestrelMinecraftMod/issues)
-[![Stars](https://img.shields.io/github/stars/firesmasher-c6/KestrelMinecraftMod?style=flat-square)](https://github.com/firesmasher-c6/KestrelMinecraftMod/stargazers)
-[![License](https://img.shields.io/github/license/firesmasher-c6/KestrelMinecraftMod?style=flat-square)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/firesmasher-c6/KestrelMinecraftMod?style=flat-square)](https://github.com/firesmasher-c6/KestrelMinecraftMod/commits)
+[GitHub Release](https://github.com/firesmasher-c6/KestrelMinecraftMod/releases) · [Issue Tracker](https://github.com/firesmasher-c6/KestrelMinecraftMod/issues) · [Source Code](https://github.com/firesmasher-c6/KestrelMinecraftMod)
 
 [Features](#-features) · [Installation](#-installation) · [Quick start](#-quick-start) · [Configuration](#-configuration) · [FAQ](#-faq) · [Developers](#-developer-guide) · [Changelog](CHANGELOG.md)
 
