@@ -7,9 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Added
-- Configurable block entity render distance limit, with Balanced, Performance and Maximum preset values.
-
 ### Planned
 - Per-entity-type allow/deny lists.
 - Optional line-of-sight (behind-walls) culling.
@@ -20,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release for Minecraft **1.21.11** (Fabric, Java 21, Mojang mappings).
 - Client-side entity culling hooked into `EntityRenderDispatcher#shouldRender`.
+- Configurable block entity render distance limit, with Balanced, Performance and Maximum preset values.
 - Eight entity categories, each with independent settings: **Players**, **Hostile Mobs**,
   **Passive Mobs**, **Dropped Items**, **XP Orbs**, **Projectiles**, **Armor Stands & Frames**, **Other Entities**.
 - Per-category **max distance in chunks**, **max rendered count** (nearest first) and **hide completely** switch.
